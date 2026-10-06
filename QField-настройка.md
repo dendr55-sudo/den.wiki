@@ -3,15 +3,16 @@
 1 Default cloud directory (D:\QFieldFromCloud)- Папка на вашем компьютере, куда будут скачиваться проекты из *облака*.<br>
 2 List of used URLs server - Адрес сервера QFieldCloud. По умолчанию это https://app.qfield.cloud/.<br>
 3 Stay signed in: Сохранять авторизацию.<br>
+4 Default packaging import directory (D:\QFieldPacket) —  используется при импорте упакованных проектов с телефона через USB или WI-FI<br>
+5 Default packaging export directory (D:\QFieldToPhone) — хранит готовый пакет (проект + данные), который вы потом скопируете на телефон. <br>
+6 Show packaging actions in the toolbar — если галочка стоит, на панели инструментов QGIS появятся кнопки для быстрой упаковки и импорта. Это очень удобно
 
-**Default packaging import directory** (D:\QFieldPacket) — это папка, откуда QGIS будет забирать пакеты, которые вы принесли с телефона<br>
-**Default packaging export directory** (D:\QGIS\Dendrarium_photoS) — это папка, куда QGIS сохранит готовый пакет (проект + данные), который вы потом скопируете на телефон. <br>
-**Show packaging actions in the toolbar** — если галочка стоит, на панели инструментов QGIS появятся кнопки для быстрой упаковки и импорта. Это очень удобно
+Если вы не используете QFieldCloud (работаете только офлайн через упаковку), параметр Default cloud directory можно оставить любым — он не влияет на упаковку. Главное — правильно настроить Packaging import/export.
 
-1. Вы упаковываете проект из Dendrarium_photoS.
+1. Вы упаковываете проект в QFieldToPhone.
 2. Копируете пакет на телефон.
 3. Работаете в поле.
-4. Скидываете пакет с телефона в D:\QFieldFromPhone.
+4. Скидываете пакет с телефона в D:\QFieldFromPhone через USB/wi-fi.
 
 **На веб-сайте QFieldCloud (раздел Settings проекта)**
 *On demand attachment files download*: Включает загрузку вложений (фото, PDF) только по запросу, а не сразу. Это экономит место на устройстве.
