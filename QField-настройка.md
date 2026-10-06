@@ -1,9 +1,8 @@
 **QFieldCloud Setting**
-1 ***Default cloud directory*** (D:\QFieldFromCloud)- Папка на вашем компьютере, куда будут скачиваться проекты из *облака*.
 
-2 **List of used URLs server** - Адрес сервера QFieldCloud. По умолчанию это https://app.qfield.cloud/.
-
-**Stay signed in**: Сохранять авторизацию.
+1 Default cloud directory (D:\QFieldFromCloud)- Папка на вашем компьютере, куда будут скачиваться проекты из *облака*.
+2 List of used URLs server - Адрес сервера QFieldCloud. По умолчанию это https://app.qfield.cloud/.
+3 Stay signed in: Сохранять авторизацию.
 
 **Default packaging import directory** (D:\QFieldPacket) — это папка, откуда QGIS будет забирать пакеты, которые вы принесли с телефона
 **Default packaging export directory** (D:\QGIS\Dendrarium_photoS) — это папка, куда QGIS сохранит готовый пакет (проект + данные), который вы потом скопируете на телефон. 
