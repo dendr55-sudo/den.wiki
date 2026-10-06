@@ -1,4 +1,25 @@
-QField: офлайн-работа без VPN
+QFieldCloud Setting
+
+**Default cloud directory** - Папка на вашем компьютере, куда будут скачиваться проекты из облака.
+**List of used URLs server** - Адрес сервера QFieldCloud. По умолчанию это https://app.qfield.cloud/.
+
+**Stay signed in**: Сохранять авторизацию.
+
+**Default packaging import directory** (D:\QFieldPacket) — это папка, откуда QGIS будет забирать пакеты, которые вы принесли с телефона
+**Default packaging export directory** (D:\QGIS\Dendrarium_photoS) — это папка, куда QGIS сохранит готовый пакет (проект + данные), который вы потом скопируете на телефон. 
+**Show packaging actions in the toolbar** — если галочка стоит, на панели инструментов QGIS появятся кнопки для быстрой упаковки и импорта. Это очень удобно,
+
+1. Вы упаковываете проект из Dendrarium_photoS.
+2. Копируете пакет на телефон.
+3. Работаете в поле.
+4. Скидываете пакет с телефона в D:\QFieldPacket.
+
+**На веб-сайте QFieldCloud (раздел Settings проекта)**
+*On demand attachment files download*: Включает загрузку вложений (фото, PDF) только по запросу, а не сразу. Это экономит место на устройстве.
+*Restrict project files:* Ограничивает доступ к файлам проекта.
+
+
+: офлайн-работа без VPN
 Суть
 
 Плагин QField в QGIS позволяет подготовить проект для мобильного приложения QField и работать с ним полностью офлайн — без интернета и VPN. Для этого используется упаковка проекта, а не облачная синхронизация QFieldCloud.
