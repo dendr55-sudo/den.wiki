@@ -4,3 +4,4 @@ Welcome to the den wiki!
 ## QField
 - [Настройки](QField-настройка)
 - [Работа с QField](Работа-с-QFieldCloud)
+- [Скачивание фотографий в QField](Скачивание-фотографий-в-QField)
