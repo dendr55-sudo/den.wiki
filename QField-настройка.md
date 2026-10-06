@@ -1,8 +1,7 @@
 **QFieldCloud Setting**
+1 ***Default cloud directory*** (D:\QFieldFromCloud)- Папка на вашем компьютере, куда будут скачиваться проекты из *облака*.
 
-**Default cloud directory** (D:\QFieldFromCloud)- Папка на вашем компьютере, куда будут скачиваться проекты из *облака*.
-
-**List of used URLs server** - Адрес сервера QFieldCloud. По умолчанию это https://app.qfield.cloud/.
+2 **List of used URLs server** - Адрес сервера QFieldCloud. По умолчанию это https://app.qfield.cloud/.
 
 **Stay signed in**: Сохранять авторизацию.
 
