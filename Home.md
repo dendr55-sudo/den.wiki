@@ -3,3 +3,4 @@ Welcome to the den wiki!
 - [Два способа запуска QGIS](Два-способа-запуска-QGIS)
 ## QField
 - [Настройки](QField-настройка)
+- [Работа с QField](Работа-с-QFieldCloud)
