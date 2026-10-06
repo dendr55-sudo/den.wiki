@@ -1,6 +1,6 @@
 **QFieldCloud Setting**
 
-**Default cloud directory** - Папка на вашем компьютере, куда будут скачиваться проекты из облака.
+**Default cloud directory** (D:\QFieldFromCloud)- Папка на вашем компьютере, куда будут скачиваться проекты из *облака*.
 
 **List of used URLs server** - Адрес сервера QFieldCloud. По умолчанию это https://app.qfield.cloud/.
 
@@ -13,7 +13,7 @@
 1. Вы упаковываете проект из Dendrarium_photoS.
 2. Копируете пакет на телефон.
 3. Работаете в поле.
-4. Скидываете пакет с телефона в D:\QFieldPacket.
+4. Скидываете пакет с телефона в D:\QFieldFromPhone.
 
 **На веб-сайте QFieldCloud (раздел Settings проекта)**
 *On demand attachment files download*: Включает загрузку вложений (фото, PDF) только по запросу, а не сразу. Это экономит место на устройстве.
