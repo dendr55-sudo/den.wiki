@@ -1,5 +1,5 @@
 Welcome to the den wiki!
-![alt](D:\Documents\_Тема 2026\Самсонов\Безымянный.png)
+![D:\Documents\_Тема 2026\Самсонов\Безымянный.png]()
 ## QGIS - QField
 - [Два способа запуска QGIS](Два-способа-запуска-QGIS)
 - [Настройки](QField-настройка)
