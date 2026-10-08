@@ -1,4 +1,4 @@
-Welcome to the den wiki!
+Welcome to the den wiki!<br>
 <img width="220" height="65" alt="Безымянный" src="https://github.com/user-attachments/assets/8f3a59b1-4557-44f3-9c1d-b76850b2a95d" />
 
 ## QGIS - QField
